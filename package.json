@@ -1,0 +1,37 @@
+{
+  "name": "dsh-conversation-search",
+  "version": "0.2.0",
+  "description": "在当前会话内搜索消息，预览命中片段并跳到原文",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenxinxin/dsh-conversation-search"
+  },
+  "bugs": {
+    "url": "https://github.com/chenxinxin/dsh-conversation-search/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib/client.js", "src", "scripts/build.mjs", "tests", "cordis.patch.yml", "README.md", "README.zh-CN.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE"],
+  "engines": {
+    "dsh": "0.2.3-alpha.2 || ^0.3.0-rc.2",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {"patch": "./cordis.patch.yml"},
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-api-session-controller", "@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify:ui": "node scripts/verify-ui.mjs"
+  },
+  "devDependencies": {"esbuild": "0.27.0"}
+}
