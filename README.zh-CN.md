@@ -1,6 +1,8 @@
-# 会话内搜索
+# DeepSeek Harness 会话内搜索
 
 在 DeepSeek Harness 当前会话中搜索自己的消息和 AI 回复，显示命中片段，并跳转到原消息。搜索会读取尚未加载到页面的历史消息，结果和查询只保存在当前搜索窗口的内存中。
+
+项目主页：[GitHub](https://github.com/chenxin13-cx/dsh-conversation-search) · [下载 v0.2.0](https://github.com/chenxin13-cx/dsh-conversation-search/releases/tag/v0.2.0)
 
 ## 功能
 

@@ -1,4 +1,14 @@
-# Conversation search
+# DeepSeek Harness 会话内搜索 · Conversation search
+
+在 DeepSeek Harness 的当前会话中搜索消息、筛选发送者，并跳转到原文。插件支持尚未加载到页面的历史消息，搜索只在本机完成。
+
+**适合中文 DSH 用户，也保留英文文档和开发说明。**
+
+> 下载与安装请前往 [v0.2.0 Release](https://github.com/chenxin13-cx/dsh-conversation-search/releases/tag/v0.2.0)。
+
+中文说明：[README.zh-CN.md](README.zh-CN.md) · English：[English documentation](#conversation-search)
+
+---
 
 Find messages inside the current DeepSeek Harness conversation, preview matching text, and jump to the original message. The search reads older history that has not been loaded into the visible transcript.
 
