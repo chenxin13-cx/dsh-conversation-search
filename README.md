@@ -29,3 +29,5 @@ npm pack
 ```
 
 See [README.zh-CN.md](README.zh-CN.md) for Chinese documentation and [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull-request guidelines. User-visible changes are recorded in [CHANGELOG.md](CHANGELOG.md).
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)

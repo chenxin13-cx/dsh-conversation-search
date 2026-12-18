@@ -5,10 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chenxinxin/dsh-conversation-search"
+    "url": "https://github.com/chenxin13-cx/dsh-conversation-search.git"
   },
   "bugs": {
-    "url": "https://github.com/chenxinxin/dsh-conversation-search/issues"
+    "url": "https://github.com/chenxin13-cx/dsh-conversation-search/issues"
   },
   "type": "module",
   "exports": {
